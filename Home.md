@@ -7,3 +7,7 @@ Welcome to the colony wiki!
   Mender OTA, in containers on a bridge network (the real rpi4↔jetson TIPC model),
   green on a stock GitHub-hosted runner. Strategy motivation + full CI setup +
   container-TIPC model.
+
+## Fleet VPN
+
+Rigs and the ground station share a separate, tag-governed tailnet: see [[Fleet VPN|Fleet-VPN]].
